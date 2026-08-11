@@ -15164,7 +15164,8 @@ do
 
             SetUpValue(EnvironmentInterfaceClient.removeDrop, 1, AddDropTable)
             SetUpValue(EnvironmentInterfaceClient.addDrop, 10, AddDropTable)
-            SetUpValue(EnvironmentInterfaceClient.addDrop, 11, SetMetaTable({}, {}))
+
+            SetUpValue(EnvironmentInterfaceClient.addDrop, 11, SetMetaTable({}, { ... }))
         end
 
 
